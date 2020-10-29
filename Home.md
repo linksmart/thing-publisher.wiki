@@ -231,5 +231,3 @@ Visit [Github](https://github.com/linksmart/thing-publisher)
 
 
 * Optionally a LSTP Thing archive can be added to the system by simply copying it into the dropzone/ directory.
-
-_Originally written by Karl Catewicz._
